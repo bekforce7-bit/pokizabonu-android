@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'uz.baraka.home'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'uz.baraka.home'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
